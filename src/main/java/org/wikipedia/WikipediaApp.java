@@ -418,6 +418,7 @@ public final class WikipediaApp {
         }
         languages.addAll(Arrays.asList(preferredLanguage));
         languages.add("en");
+        languages.add("mul");
 
         final List<WikidataEntry> result = new ArrayList<>(wdEntries.size());
         ListUtil.processInBatches(wdEntries, 50, batch -> {
